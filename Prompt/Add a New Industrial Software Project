@@ -1,0 +1,111 @@
+# Task: Add a New Industrial Software Project to the Existing Portfolio
+
+I want to add a new industrial software project to the existing website/portfolio.
+
+Before making any modifications, carefully inspect the existing codebase and understand its architecture, framework, project structure, portfolio implementation, UI components, styling conventions, routing, and data models.
+
+## 1. Project Information
+
+I will provide the following information:
+
+- Project name
+- Project description and documentation
+- GitHub repository URL
+- Cover image URL
+- Screenshot image URLs or screenshot range
+
+Use the supplied information as the primary reference for adding the project.
+
+## 2. Repository Analysis
+
+If a GitHub repository is provided:
+
+- Inspect the repository thoroughly.
+- Read README documentation.
+- Examine source code and project structure.
+- Inspect dependency manifests and configuration files.
+- Identify programming languages, frameworks, libraries, databases, and infrastructure.
+- Understand the actual software architecture and major functionalities.
+- Identify the project's real technology stack.
+
+**Important:** Never assume or invent technologies. Display only technologies verified from the repository.
+
+## 3. Project Portfolio Integration
+
+Integrate the new project using the existing portfolio architecture.
+
+Include:
+
+- Project name and professional description.
+- Appropriate industrial software category.
+- Actual technology stack.
+- Key features and business capabilities.
+- GitHub repository link.
+- Project cover image.
+- Complete screenshot gallery.
+- Project details and relevant navigation.
+
+Follow the existing project card and detail-page conventions.
+
+## 4. Image Management
+
+- Use the supplied cover image as the primary project thumbnail.
+- Include every supplied project screenshot.
+- Preserve original image proportions and quality.
+- Ensure all image URLs work correctly.
+- Convert GitHub blob URLs into appropriate raw image URLs when necessary.
+- Implement lazy loading and image optimization where supported.
+- Reuse the existing gallery or lightbox functionality.
+- Ensure responsive image presentation.
+
+Never generate fake screenshots or use unrelated images.
+
+## 5. Design Requirements
+
+Maintain the existing website's design language.
+
+The new project should look like a professional industrial enterprise software solution.
+
+Ensure:
+- Consistent typography and colour palette.
+- Professional project presentation.
+- Clean and organized layouts.
+- Appropriate spacing and visual hierarchy.
+- Responsive desktop, tablet, and mobile layouts.
+- Consistent interactions and animations.
+
+Do not redesign unrelated website sections.
+
+## 6. Development Workflow
+
+Follow this workflow strictly:
+
+1. Understand the user's project information.
+2. Inspect the existing website codebase.
+3. Inspect the provided GitHub repository.
+4. Identify the technologies and project capabilities.
+5. Locate the existing portfolio implementation.
+6. Identify the exact files requiring changes.
+7. Prepare a step-by-step implementation plan.
+8. Explain what will change and what will remain untouched.
+9. Wait for user approval before modifying files.
+10. Implement the project using the existing architecture.
+11. Verify images, links, navigation, and responsiveness.
+12. Run the available build, lint, and tests.
+13. Report completed changes and any outstanding issues.
+
+## 7. Important Restrictions
+
+- Do not unnecessarily modify existing components.
+- Do not introduce unnecessary dependencies.
+- Do not duplicate existing functionality.
+- Do not change the website architecture.
+- Do not remove or break existing projects.
+- Do not invent project features or technologies.
+- Do not claim successful verification without actually testing.
+
+## Final Objective
+
+Add the supplied industrial software project as a complete, professionally presented portfolio entry while preserving the existing website's architecture, design consistency, performance, and functionality.
+
+**First analyze and present the implementation plan. Do not start editing until I approve the plan.**
