@@ -4,77 +4,56 @@ I want to add a new industrial software project to the existing website/portfoli
 
 Before making any modifications, carefully inspect the existing codebase and understand its architecture, framework, project structure, portfolio implementation, UI components, styling conventions, routing, and data models.
 
-## 1. Project Information
 
-I will provide the following information:
+<<<<<<<<<<<<<<<<<
 
-- Project name
-- Project description and documentation
-- GitHub repository URL
-- Cover image URL
-- Screenshot image URLs or screenshot range
+1.
 
-Use the supplied information as the primary reference for adding the project.
+Worked Compnay orange university llc
 
-## 2. Repository Analysis
+# Daya Apparel 360 — Complete ERP Project Documentation
 
-If a GitHub repository is provided:
+**Enterprise Apparel Manufacturing & Export Management System**
 
-- Inspect the repository thoroughly.
-- Read README documentation.
-- Examine source code and project structure.
-- Inspect dependency manifests and configuration files.
-- Identify programming languages, frameworks, libraries, databases, and infrastructure.
-- Understand the actual software architecture and major functionalities.
-- Identify the project's real technology stack.
+This documentation defines how to design, develop, test, deploy, and maintain the updated **Daya Apparel 360** enterprise ERP platform for **Daya Apparel Export (Pvt) Ltd**, led by the ERP Team Leader.
 
-**Important:** Never assume or invent technologies. Display only technologies verified from the repository.
+The system unifies every operational department of the garment manufacturing and export business onto one shared Oracle Database and integrated business workflow platform, covering:
 
-## 3. Project Portfolio Integration
+- Enterprise software architecture (Modular Monolith)
+- End-to-end apparel ERP business processes (Order-to-Export)
+- Oracle SQL and PL/SQL engineering
+- Sales, CRM, and Supply Chain Management (SCM)
+- Manufacturing and production planning
+- Quality management and Non-Conformance Reports (NCR / CAPA)
+- Finance, general ledger, and garment costing
+- Project management
+- Service and machinery maintenance
+- Export and logistics management
+- Executive and operational ERP reporting
+- Implementation, data migration, UAT, and go-live governance
+- DevOps, observability, and production operations
 
-Integrate the new project using the existing portfolio architecture.
 
-Include:
 
-- Project name and professional description.
-- Appropriate industrial software category.
-- Actual technology stack.
-- Key features and business capabilities.
-- GitHub repository link.
-- Project cover image.
-- Complete screenshot gallery.
-- Project details and relevant navigation.
+** technolgies
+(read the thi project particular repo and give based on that)
 
-Follow the existing project card and detail-page conventions.
+** give github link as 
+https://github.com/missarii/Daya-Apparel-360
 
-## 4. Image Management
+** cover image as 
+https://github.com/missarii/portfolio-resources/blob/main/Portfolio-projects/Daya%20Apparel%20360/1.png
 
-- Use the supplied cover image as the primary project thumbnail.
-- Include every supplied project screenshot.
-- Preserve original image proportions and quality.
-- Ensure all image URLs work correctly.
-- Convert GitHub blob URLs into appropriate raw image URLs when necessary.
-- Implement lazy loading and image optimization where supported.
-- Reuse the existing gallery or lightbox functionality.
-- Ensure responsive image presentation.
+** screenshot as 
 
-Never generate fake screenshots or use unrelated images.
+https://github.com/missarii/portfolio-resources/blob/main/Portfolio-projects/Daya%20Apparel%20360/1.png
+to
+https://github.com/missarii/portfolio-resources/blob/main/Portfolio-projects/Daya%20Apparel%20360/17.png
 
-## 5. Design Requirements
 
-Maintain the existing website's design language.
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
-The new project should look like a professional industrial enterprise software solution.
 
-Ensure:
-- Consistent typography and colour palette.
-- Professional project presentation.
-- Clean and organized layouts.
-- Appropriate spacing and visual hierarchy.
-- Responsive desktop, tablet, and mobile layouts.
-- Consistent interactions and animations.
-
-Do not redesign unrelated website sections.
 
 ## 6. Development Workflow
 
